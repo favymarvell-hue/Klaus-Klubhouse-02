@@ -90,7 +90,7 @@ export const Canvas: React.FC<CanvasProps> = ({ onSave, onClose }) => {
            </div>
            <div className="flex flex-col items-center gap-2">
              <span className="text-[8px] font-black text-zinc-700">SIZE</span>
-             <input type="range" min="1" max="50" vertical="true" value={brushSize} onChange={(e) => setBrushSize(parseInt(e.target.value))} className="w-1.5 h-32 accent-white appearance-none bg-zinc-800 rounded-full" />
+             <input type="range" min="1" max="50" value={brushSize} onChange={(e) => setBrushSize(parseInt(e.target.value))} className="w-1.5 h-32 accent-white appearance-none bg-zinc-800 rounded-full" />
            </div>
         </aside>
 
